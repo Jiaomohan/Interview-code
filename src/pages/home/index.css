@@ -1,0 +1,274 @@
+.chat-container {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  background-color: #2b2b2b;
+  color: #e0e0e0;
+}
+
+/* 中间列表栏 */
+.chat-list-panel {
+  width: 280px;
+  background-color: #2e2e2e; /* 稍亮一点的深灰 */
+  border-right: 1px solid #3a3a3a;
+  display: flex;
+  flex-direction: column;
+}
+
+.chat-list-header {
+  height: 60px;
+  padding: 0 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background-color: #2e2e2e;
+  /* -webkit-app-region: drag; */
+}
+
+.search-box {
+  flex: 1;
+  background-color: #3a3a3a;
+  height: 28px;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  padding: 0 8px;
+}
+
+.search-icon {
+  color: #888;
+  margin-right: 6px;
+  font-size: 14px;
+}
+
+.search-box input {
+  background: transparent;
+  border: none;
+  outline: none;
+  color: #fff;
+  font-size: 12px;
+  width: 100%;
+}
+
+.add-btn {
+  width: 28px;
+  height: 28px;
+  background-color: #3a3a3a;
+  border: none;
+  border-radius: 4px;
+  color: #aaa;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+}
+
+.add-btn:hover {
+  background-color: #444;
+}
+
+.chat-list-content {
+  flex: 1;
+  overflow-y: auto;
+    scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* IE and Edge */
+}
+
+.chat-item {
+  padding: 12px;
+  display: flex;
+  gap: 10px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.chat-item:hover {
+  background-color: #363636;
+}
+
+.chat-item.active {
+  background-color: #3b3b3b; /* 选中态背景 */
+}
+
+.chat-avatar {
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+}
+
+.chat-avatar img {
+  width: 100%;
+  height: 100%;
+  border-radius: 4px;
+  object-fit: cover;
+}
+
+.avatar-placeholder {
+  width: 100%;
+  height: 100%;
+  background-color: #3478f6; /* 蓝色占位 */
+  border-radius: 4px;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.chat-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow: hidden;
+}
+
+.chat-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.chat-name {
+  font-size: 14px;
+  color: #e0e0e0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 140px;
+}
+
+.chat-time {
+  font-size: 11px;
+  color: #666;
+}
+
+.chat-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.chat-msg {
+  font-size: 12px;
+  color: #888;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 160px;
+}
+
+.mute-icon {
+  font-size: 12px;
+  color: #666;
+}
+
+/* 右侧详情栏 */
+.chat-detail-panel {
+  flex: 1;
+  background-color: #1a1a1a; /* 主要是深黑色 */
+  display: flex;
+  flex-direction: column;
+}
+
+.chat-detail-header {
+  height: 60px;
+  border-bottom: 1px solid #333;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+  /* -webkit-app-region: drag; */
+}
+
+.header-title {
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.chat-detail-content {
+  flex: 1;
+  padding: 20px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.time-divider {
+  font-size: 12px;
+  color: #666;
+  margin: 10px 0;
+}
+
+.message-card {
+  background-color: #2b2b2b;
+  width: 100%;
+  max-width: 500px;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.card-header {
+  padding: 15px;
+}
+
+.card-title {
+  font-size: 16px;
+  font-weight: 500;
+  color: #fff;
+}
+
+.card-body {
+  padding: 0 15px 15px;
+  color: #ccc;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.card-subject, .card-text {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  margin-bottom: 8px;
+  color: #aaa;
+}
+
+.card-footer {
+  padding: 12px 15px;
+  border-top: 1px solid #3a3a3a;
+  display: flex;
+  justify-content: space-between;
+  color: #ccc;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.card-footer:hover {
+  background-color: #333;
+}
+
+.arrow {
+  color: #666;
+}
+
+.chat-detail-footer {
+    height: 50px;
+    border-top: 1px solid #333;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.footer-action {
+    color: #ccc;
+    cursor: pointer;
+    font-size: 14px;
+}
+.footer-action:hover {
+    color: #fff;
+}
